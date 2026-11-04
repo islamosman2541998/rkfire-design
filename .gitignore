@@ -1,0 +1,10 @@
+.superpowers/
+node_modules/
+*.zip
+tmp/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

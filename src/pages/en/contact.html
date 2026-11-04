@@ -1,0 +1,89 @@
+<!-- @meta {"title":"Contact Us — Riyadh, Dammam & Jeddah Branches","heading":"Contact us","description":"Phone numbers and emails for Rokn Agzal branches in Riyadh, Dammam and Jeddah, plus a contact form for enquiries and technical support.","nav":"contact"} -->
+<!-- @include head -->
+<!-- @include header -->
+<main id="main">
+  <!-- @include page-header -->
+
+  <section class="rk-section">
+    <div class="container">
+      <div class="row g-3 mb-5">
+        <!-- @foreach branches -->
+        <div class="col-md-4">
+          <div class="rk-branch">
+            <h2 class="h3">Riyadh <span class="rk-tag">Head office</span></h2>
+            <ul>
+              <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+966536001427">+966 53 600 1427</a></li>
+              <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:info@rkfire.net">info@rkfire.net</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="rk-branch">
+            <h2 class="h3">Dammam</h2>
+            <ul>
+              <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+966506529642">+966 50 652 9642</a></li>
+              <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:sales@rkfire.net">sales@rkfire.net</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="rk-branch">
+            <h2 class="h3">Jeddah</h2>
+            <ul>
+              <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+966536001427">+966 53 600 1427</a></li>
+              <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:jed@rkfire.net">jed@rkfire.net</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- @endforeach -->
+      </div>
+
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-7">
+          <span class="rk-eyebrow">Write to us</span>
+          <h2 class="rk-h2">Send a message</h2>
+          <form class="rk-form rk-form-box" id="rk-contact" data-rk-form="simple" action="#" method="post">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label" for="c-name">Name <span class="req">*</span></label>
+                <input class="form-control" id="c-name" name="name" autocomplete="name" data-rules="required" aria-describedby="c-name-error">
+                <div class="rk-field-error" id="c-name-error" aria-live="polite"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label" for="c-email">Email <span class="req">*</span></label>
+                <input class="form-control" id="c-email" name="email" type="email" autocomplete="email" data-rules="required email" aria-describedby="c-email-error">
+                <div class="rk-field-error" id="c-email-error" aria-live="polite"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label" for="c-phone">Mobile</label>
+                <input class="form-control" id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XXXXXXXX" data-rules="phone" aria-describedby="c-phone-error">
+                <div class="rk-field-error" id="c-phone-error" aria-live="polite"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label" for="c-dept">Department</label>
+                <select class="form-select" id="c-dept" name="department">
+                  <option>Sales</option><option>Technical support</option><option>Maintenance</option><option>Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="c-message">Message <span class="req">*</span></label>
+                <textarea class="form-control" id="c-message" name="message" rows="5" data-rules="required" aria-describedby="c-message-error"></textarea>
+                <div class="rk-field-error" id="c-message-error" aria-live="polite"></div>
+              </div>
+              <div class="col-12"><button class="btn-rk" type="submit">Send</button></div>
+            </div>
+          </form>
+          <div class="rk-form-success" role="status" hidden></div>
+        </div>
+        <div class="col-lg-5">
+          <span class="rk-eyebrow">Location</span>
+          <h2 class="rk-h2">Head office — Riyadh</h2>
+          <iframe class="rk-map" title="Map of the Riyadh head office" src="https://www.google.com/maps?q=Riyadh%2C%20Saudi%20Arabia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- @include jsonld -->
+</main>
+<!-- @include footer -->
+<!-- @include scripts -->

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Styleguide — RKFIRE</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .sg-swatch { border: 1px solid var(--rk-line); }
+    .sg-swatch div { height: 72px; }
+    .sg-swatch code { display: block; padding: .5rem; font-size: .8rem; direction: ltr; }
+    .sg-label { font-size: .75rem; font-weight: 700; color: var(--rk-muted); text-transform: uppercase; letter-spacing: .05em; margin-block: 2.5rem 1rem; border-block-end: 1px solid var(--rk-line); padding-block-end: .5rem; }
+  </style>
+</head>
+<body>
+<main class="container py-5">
+  <p><img src="assets/images/brand/logo.png" alt="RKFIRE" width="427" height="160" style="height:80px;width:auto"> <img src="assets/images/brand/logo-dark.png" alt="RKFIRE" width="410" height="160" style="height:80px;width:auto;border-radius:8px"></p>
+  <h1>دليل التصميم — RKFIRE</h1>
+  <p>حسب الهوية البصرية RKFIRE Brand Identity. <button class="btn-rk-outline" type="button" onclick="var h=document.documentElement;var r=h.dir==='rtl';h.dir=r?'ltr':'rtl';document.querySelector('link').href='assets/vendor/bootstrap/bootstrap'+(r?'':'.rtl')+'.min.css';">تبديل الاتجاه RTL / LTR</button></p>
+
+  <div class="sg-label">الألوان</div>
+  <div class="row g-3">
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-red)"></div><code>--rk-red #c71414<br>Primary Red — الأحمر الأساسي</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-orange)"></div><code>--rk-orange #f04b23<br>Orange Red — الأحمر البرتقالي</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-yellow)"></div><code>--rk-yellow #f7b500<br>Safety Yellow — الأصفر للسلامة</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-charcoal)"></div><code>--rk-charcoal #2e3136<br>Charcoal — الرمادي الداكن</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-surface)"></div><code>--rk-surface #f5f5f3<br>Off-White — الأبيض الفاتح</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-red-dark)"></div><code>--rk-red-dark #a30f0f<br>Red hover</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-muted)"></div><code>--rk-muted #5f6368<br>Secondary text</code></div></div>
+    <div class="col-6 col-md-3"><div class="sg-swatch"><div style="background:var(--rk-line)"></div><code>--rk-line #e4e4e0<br>Borders</code></div></div>
+    <div class="col-12"><div class="sg-swatch"><div style="background:var(--rk-tri);height:12px"></div><code>--rk-tri — red / orange / yellow stripe</code></div></div>
+  </div>
+
+  <div class="sg-label">الخطوط</div>
+  <span class="rk-eyebrow">Eyebrow — أنظمة مكافحة الحريق</span>
+  <h1>H1 شريكك في حماية المنشآت من الحريق</h1>
+  <h2>H2 مجموعات مضخات الحريق</h2>
+  <h3>H3 الرشاشات الأوتوماتيكية</h3>
+  <p class="rk-lead">نص رئيسي (Lead): مضخات حريق معتمدة، وأنظمة رش وفوم وغاز، وصيانة دورية حسب متطلبات الدفاع المدني.</p>
+  <p>نص عادي بخط Cairo. English body text is Inter, headings Montserrat — Fire pumps 50–3000 GPM.</p>
+
+  <div class="sg-label">الأزرار والروابط</div>
+  <div class="d-flex flex-wrap gap-3 align-items-center">
+    <a class="btn-rk" href="#">اطلب عرض سعر</a>
+    <a class="btn-rk-outline" href="#">تصفّح المنتجات</a>
+    <a class="rk-link-arrow" href="#">تفاصيل النظام <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+    <span class="rk-lang">EN</span>
+  </div>
+
+  <div class="sg-label">الشارات والشرائح</div>
+  <div class="rk-badges mt-0"><span class="rk-badge-cert"><i class="bi bi-patch-check" aria-hidden="true"></i>UL Listed</span><span class="rk-badge-cert">FM Approved</span><span class="rk-badge-cert">NFPA 20</span></div>
+  <div class="d-flex gap-2 mt-3"><span class="rk-spec-chip">50–1500 GPM</span><span class="rk-spec-chip">87–323 PSI</span><span class="rk-std">NFPA 13</span></div>
+
+  <div class="sg-label">كارت منتج</div>
+  <div class="row"><div class="col-md-4">
+    <article class="rk-product-card">
+      <div class="rk-product-card__media"><img src="assets/images/products/rkfire-package/edj.webp" alt="" width="235" height="254"></div>
+      <div class="rk-product-card__body"><h3><a href="#">RKFIRE E.D.J</a></h3><p>كهربا + ديزل + جوكي على قاعدة واحدة</p><div class="rk-product-card__specs"><span class="rk-spec-chip">50–1500 GPM</span><span class="rk-spec-chip">E.D.J</span></div></div>
+    </article>
+  </div></div>
+
+  <div class="sg-label">حقل فورم وخطأ</div>
+  <form class="rk-form" style="max-width:420px" novalidate>
+    <label class="form-label" for="sg-phone">رقم الجوال <span class="req">*</span></label>
+    <input class="form-control is-invalid" id="sg-phone" value="0123" aria-describedby="sg-phone-err">
+    <div class="rk-field-error" id="sg-phone-err">رقم الجوال غير صحيح (مثال: 05XXXXXXXX)</div>
+    <div class="rk-form-success mt-3" role="status">تم استلام طلبك، وسنتواصل معك قريبًا</div>
+  </form>
+
+  <div class="sg-label">جدول مواصفات</div>
+  <div class="table-responsive rk-table-wrap">
+    <table class="table rk-spec-table">
+      <thead><tr><th>الموديل</th><th class="num">التدفق (GPM)</th><th class="num">الضغط (PSI)</th><th>نوع التشغيل</th></tr></thead>
+      <tbody><tr><td>RKFIRE E.D.J</td><td class="num">500</td><td class="num">100</td><td>كهربا + ديزل</td></tr><tr><td>RKFIRE D.J</td><td class="num">750</td><td class="num">125</td><td>ديزل</td></tr></tbody>
+    </table>
+  </div>
+</main>
+</body>
+</html>

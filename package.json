@@ -1,0 +1,10 @@
+{
+  "name": "rkfire-design",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch",
+    "check": "node build.js --check",
+    "test": "node --test tests/*.test.js"
+  }
+}

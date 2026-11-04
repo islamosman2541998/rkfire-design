@@ -1,0 +1,346 @@
+{
+  "brand/logo.png": [
+    427,
+    160
+  ],
+  "services/engineering-team.webp": [
+    781,
+    782
+  ],
+  "services/engineering-drawing.webp": [
+    1600,
+    1138
+  ],
+  "services/electrical.webp": [
+    1125,
+    794
+  ],
+  "services/hvac.webp": [
+    1127,
+    796
+  ],
+  "projects/process-plant.webp": [
+    1129,
+    802
+  ],
+  "services/commissioning.webp": [
+    210,
+    156
+  ],
+  "services/balancing.webp": [
+    157,
+    110
+  ],
+  "services/testing.webp": [
+    165,
+    130
+  ],
+  "services/rewinding.webp": [
+    157,
+    102
+  ],
+  "services/control-panel.webp": [
+    157,
+    116
+  ],
+  "services/alignment.webp": [
+    159,
+    98
+  ],
+  "services/engine-repair.webp": [
+    156,
+    104
+  ],
+  "services/fabrication.webp": [
+    158,
+    100
+  ],
+  "products/rkfire-package/edj.webp": [
+    235,
+    254
+  ],
+  "products/rkfire-package/dj.webp": [
+    313,
+    308
+  ],
+  "products/rkfire-package/skid.webp": [
+    258,
+    282
+  ],
+  "products/rkfire-package/end-suction.webp": [
+    252,
+    244
+  ],
+  "products/rkfire-package/electric-motor.webp": [
+    190,
+    158
+  ],
+  "products/rkfire-package/diesel-engine.webp": [
+    256,
+    314
+  ],
+  "products/rkfire-package/jockey.webp": [
+    118,
+    332
+  ],
+  "products/rkfire-package/control-panel.webp": [
+    109,
+    134
+  ],
+  "products/ebitt-ul/package.webp": [
+    312,
+    208
+  ],
+  "products/ul-fm/packages.webp": [
+    516,
+    252
+  ],
+  "products/ul-fm/end-suction.webp": [
+    347,
+    242
+  ],
+  "products/ul-fm/split-case.webp": [
+    384,
+    364
+  ],
+  "products/ul-fm/skid.webp": [
+    421,
+    394
+  ],
+  "products/ul-fm/vertical-turbine.webp": [
+    142,
+    880
+  ],
+  "products/ul-fm/jockey.webp": [
+    98,
+    202
+  ],
+  "products/accessories/pressure-tank.webp": [
+    108,
+    126
+  ],
+  "products/ul-fm/controller.webp": [
+    183,
+    232
+  ],
+  "products/ul-fm/multi-pump.webp": [
+    474,
+    266
+  ],
+  "products/accessories/relief-valve.webp": [
+    79,
+    86
+  ],
+  "products/accessories/flow-meter.webp": [
+    132,
+    122
+  ],
+  "products/accessories/air-release-valve.webp": [
+    83,
+    98
+  ],
+  "products/accessories/alarm-check-valve.webp": [
+    100,
+    104
+  ],
+  "products/accessories/pressure-gauge.webp": [
+    78,
+    98
+  ],
+  "products/accessories/gate-valve.webp": [
+    71,
+    118
+  ],
+  "products/accessories/flexible-joint.webp": [
+    69,
+    64
+  ],
+  "products/accessories/check-valve.webp": [
+    75,
+    62
+  ],
+  "products/accessories/butterfly-valve.webp": [
+    72,
+    64
+  ],
+  "products/accessories/alarm-valve-set.webp": [
+    225,
+    124
+  ],
+  "systems/sprinkler-hydrant.webp": [
+    512,
+    178
+  ],
+  "systems/sprinkler-layout.webp": [
+    560,
+    554
+  ],
+  "systems/clean-agent.webp": [
+    706,
+    270
+  ],
+  "systems/hose-reel.webp": [
+    1366,
+    768
+  ],
+  "systems/alarm-panel.webp": [
+    304,
+    226
+  ],
+  "brands/ebitt.webp": [
+    758,
+    404
+  ],
+  "brands/armstrong.webp": [
+    154,
+    44
+  ],
+  "brands/patterson.webp": [
+    114,
+    64
+  ],
+  "brands/peerless.webp": [
+    127,
+    58
+  ],
+  "brands/pentair.webp": [
+    116,
+    62
+  ],
+  "brands/lowara.webp": [
+    132,
+    42
+  ],
+  "brands/speroni.webp": [
+    146,
+    38
+  ],
+  "brands/purity.webp": [
+    163,
+    42
+  ],
+  "brands/grundfos.webp": [
+    135,
+    44
+  ],
+  "brands/ksb.webp": [
+    112,
+    42
+  ],
+  "brands/united-agf.webp": [
+    83,
+    108
+  ],
+  "brands/giacomini.webp": [
+    167,
+    36
+  ],
+  "brands/nibco.webp": [
+    90,
+    34
+  ],
+  "brands/ashcroft.webp": [
+    128,
+    30
+  ],
+  "brands/lede.webp": [
+    89,
+    52
+  ],
+  "brands/mueller-steam.webp": [
+    142,
+    28
+  ],
+  "brands/kennedy.webp": [
+    156,
+    34
+  ],
+  "brands/potter.webp": [
+    116,
+    30
+  ],
+  "brands/mueller.webp": [
+    91,
+    30
+  ],
+  "brands/val-matic.webp": [
+    109,
+    36
+  ],
+  "brands/globe-hanger.webp": [
+    108,
+    42
+  ],
+  "brands/ocv.webp": [
+    61,
+    64
+  ],
+  "brands/globe.webp": [
+    119,
+    56
+  ],
+  "brands/cla-val.webp": [
+    77,
+    74
+  ],
+  "certificates/ul-listed.webp": [
+    163,
+    82
+  ],
+  "certificates/fm-approved.webp": [
+    138,
+    86
+  ],
+  "certificates/ul-fm-nfpa.webp": [
+    395,
+    110
+  ],
+  "workshop/package-assembled.webp": [
+    960,
+    720
+  ],
+  "workshop/edj-package.webp": [
+    960,
+    720
+  ],
+  "workshop/jockey-sets.webp": [
+    1242,
+    1410
+  ],
+  "workshop/duplex-header.webp": [
+    1242,
+    1152
+  ],
+  "workshop/diesel-package.webp": [
+    1242,
+    1188
+  ],
+  "workshop/electric-package.webp": [
+    960,
+    720
+  ],
+  "workshop/booster-sets.webp": [
+    960,
+    720
+  ],
+  "workshop/packages-row.webp": [
+    960,
+    720
+  ],
+  "brand/favicon.png": [
+    64,
+    64
+  ],
+  "home/og.jpg": [
+    1200,
+    630
+  ],
+  "brand/logo-dark.png": [
+    410,
+    160
+  ],
+  "brand/apple-touch-icon.png": [
+    180,
+    180
+  ]
+}

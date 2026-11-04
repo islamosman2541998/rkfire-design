@@ -1,0 +1,154 @@
+<!-- @meta {"title":"Request a Quote for a Fire Pump or Fire Protection System","heading":"Request a quote","description":"Request a technical quotation from Rokn Agzal for a fire pump, a fire protection system or a maintenance contract in three steps: request type, specification and contact details.","nav":""} -->
+<!-- @include head -->
+<!-- @include header -->
+<main id="main">
+  <!-- @include page-header -->
+
+  <section class="rk-section">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-8">
+          <form class="rk-form rk-form-box rk-wizard" id="rk-quote" action="#" method="post">
+            <ol class="rk-wizard__steps">
+              <li aria-current="step"><span class="rk-wizard__no">1</span>Request</li>
+              <li><span class="rk-wizard__no">2</span>Specification</li>
+              <li><span class="rk-wizard__no">3</span>Contact details</li>
+            </ol>
+
+            <fieldset data-step="1">
+              <legend>What do you need?</legend>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="q-type">Request type <span class="req">*</span></label>
+                  <select class="form-select" id="q-type" name="type" data-rules="required" aria-describedby="q-type-error">
+                    <option value="">Select</option>
+                    <option value="pump">Fire pump</option>
+                    <option value="system">Fire protection system</option>
+                    <option value="maintenance">Maintenance / contract</option>
+                  </select>
+                  <div class="rk-field-error" id="q-type-error" aria-live="polite"></div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-product">Product or system <span class="req">*</span></label>
+                  <select class="form-select" id="q-product" name="product" data-rules="required" aria-describedby="q-product-error">
+                    <option value="">Select</option>
+                    <optgroup label="RKFIRE packages">
+                      <option value="rkfire-edj">RKFIRE E.D.J — electric + diesel + jockey</option>
+                      <option value="rkfire-dj">RKFIRE D.J — diesel + jockey</option>
+                      <option value="rkfire-ej">RKFIRE E.J — electric + jockey</option>
+                    </optgroup>
+                    <optgroup label="EBITT UL Listed">
+                      <option value="ebitt-end-suction">EBITT End Suction</option>
+                      <option value="ebitt-split-case">EBITT Split Case</option>
+                    </optgroup>
+                    <optgroup label="UL / FM Approved">
+                      <option value="ulfm-end-suction">End Suction</option>
+                      <option value="ulfm-split-case">Split Case</option>
+                      <option value="ulfm-vertical-turbine">Vertical Turbine</option>
+                    </optgroup>
+                    <optgroup label="Fire protection systems">
+                      <option value="sprinkler">Automatic sprinklers</option>
+                      <option value="hose-reel">Hose reels</option>
+                      <option value="hydrant">Fire hydrants</option>
+                      <option value="foam">Foam systems</option>
+                      <option value="clean-agent">Clean agent systems</option>
+                    </optgroup>
+                    <option value="other">Other / not sure</option>
+                  </select>
+                  <div class="rk-field-error" id="q-product-error" aria-live="polite"></div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="2" hidden>
+              <legend>Required specification</legend>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label class="form-label" for="q-gpm">Flow (GPM)</label>
+                  <input class="form-control" id="q-gpm" name="gpm" inputmode="numeric" placeholder="e.g. 750">
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="q-psi">Pressure (PSI)</label>
+                  <input class="form-control" id="q-psi" name="psi" inputmode="numeric" placeholder="e.g. 120">
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="q-drive">Driver</label>
+                  <select class="form-select" id="q-drive" name="drive">
+                    <option value="">Not specified</option>
+                    <option value="electric">Electric</option>
+                    <option value="diesel">Diesel</option>
+                    <option value="electric-diesel">Electric + diesel standby</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-facility">Facility type</label>
+                  <select class="form-select" id="q-facility" name="facility">
+                    <option value="">Select</option>
+                    <option>Warehouse</option><option>Factory</option><option>Commercial building</option><option>Residential building</option><option>Hospital / school</option><option>Other</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-city">City <span class="req">*</span></label>
+                  <select class="form-select" id="q-city" name="city" data-rules="required" aria-describedby="q-city-error">
+                    <option value="">Select</option>
+                    <option>Riyadh</option><option>Dammam</option><option>Jeddah</option><option>Other city</option>
+                  </select>
+                  <div class="rk-field-error" id="q-city-error" aria-live="polite"></div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="3" hidden>
+              <legend>Contact details</legend>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="q-name">Name <span class="req">*</span></label>
+                  <input class="form-control" id="q-name" name="name" autocomplete="name" data-rules="required" aria-describedby="q-name-error">
+                  <div class="rk-field-error" id="q-name-error" aria-live="polite"></div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-company">Company</label>
+                  <input class="form-control" id="q-company" name="company" autocomplete="organization">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-phone">Mobile <span class="req">*</span></label>
+                  <input class="form-control" id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XXXXXXXX" data-rules="required phone" aria-describedby="q-phone-error">
+                  <div class="rk-field-error" id="q-phone-error" aria-live="polite"></div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-email">Email</label>
+                  <input class="form-control" id="q-email" name="email" type="email" autocomplete="email" data-rules="email" aria-describedby="q-email-error">
+                  <div class="rk-field-error" id="q-email-error" aria-live="polite"></div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="q-notes">Notes</label>
+                  <textarea class="form-control" id="q-notes" name="notes" rows="4" placeholder="e.g. warehouse area, storage height, existing water tank…"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="rk-wizard__nav">
+              <button class="btn-rk-outline" type="button" data-rk-back><i class="bi bi-arrow-left" aria-hidden="true"></i> Back</button>
+              <button class="btn-rk" type="button" data-rk-next>Next <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+              <button class="btn-rk d-none" type="submit">Send request</button>
+            </div>
+          </form>
+          <div class="rk-form-success" role="status" hidden></div>
+        </div>
+        <div class="col-lg-4">
+          <div class="rk-branch">
+            <h2 class="h3">Prefer to talk directly?</h2>
+            <ul>
+              <li><i class="bi bi-whatsapp" aria-hidden="true"></i><a href="https://wa.me/966506529642">+966 50 652 9642</a></li>
+              <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+966536001427">+966 53 600 1427</a></li>
+              <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:sales@rkfire.net">sales@rkfire.net</a></li>
+            </ul>
+            <p class="small mt-3 mb-0">We reply to requests on the same working day, Sunday to Thursday.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @include footer -->
+<!-- @include scripts -->

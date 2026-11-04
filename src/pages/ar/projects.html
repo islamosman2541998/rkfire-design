@@ -1,0 +1,87 @@
+<!-- @meta {"title":"مشاريع مضخات وأنظمة الحريق","heading":"المشاريع","description":"نماذج من مشاريع ركن أجزال في توريد وتركيب مضخات الحريق وأنظمة الرشاشات والهيدرانت والفوم والغاز في الرياض والدمام وجدة.","nav":"projects"} -->
+<!-- @include head -->
+<!-- @include header -->
+<main id="main">
+  <!-- @include page-header -->
+
+  <section class="rk-section" data-rk-filterable>
+    <div class="container">
+      <div class="alert alert-warning rounded-0 mb-4" role="note"><b>بيانات تجريبية:</b> المشاريع المعروضة نماذج لتوضيح التصميم، وتُستبدل بمشاريع الشركة الحقيقية.</div>
+      <div class="rk-filters" role="group" aria-label="تصفية المشاريع">
+        <div class="rk-filter-group">
+          <span class="rk-filter-group__label">المدينة:</span>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="all" aria-pressed="true">الكل</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="riyadh" aria-pressed="false">الرياض</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="dammam" aria-pressed="false">الدمام</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="jeddah" aria-pressed="false">جدة</button>
+        </div>
+        <div class="rk-filter-group">
+          <span class="rk-filter-group__label">النظام:</span>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="all" aria-pressed="true">الكل</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="pump" aria-pressed="false">مضخات حريق</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="sprinkler" aria-pressed="false">رشاشات</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="hydrant" aria-pressed="false">هيدرانت</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="foam" aria-pressed="false">رغوة</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="clean-agent" aria-pressed="false">غاز</button>
+        </div>
+      </div>
+      <p class="visually-hidden" aria-live="polite" data-rk-filter-status></p>
+      <div class="row g-4">
+        <!-- @foreach projects -->
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="dammam" data-systems="pump sprinkler">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">نموذج</span>
+            <div class="rk-project-card__media"><img src="../assets/images/services/hvac.webp" alt="شبكة مواسير ومحابس في مستودع" width="1127" height="796" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">مستودع لوجستي — الدمام</a></h2>
+              <div class="rk-project-card__meta"><span>مضخة UL/FM ‏1000 GPM</span><span>شبكة رشاشات</span><span>2025</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="riyadh" data-systems="pump hydrant">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">نموذج</span>
+            <div class="rk-project-card__media"><img src="../assets/images/services/electrical.webp" alt="غرفة لوحات كهرباء" width="1125" height="794" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">مجمّع تجاري — الرياض</a></h2>
+              <div class="rk-project-card__meta"><span>RKFIRE E.D.J</span><span>شبكة هيدرانت</span><span>2024</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="jeddah" data-systems="foam pump">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">نموذج</span>
+            <div class="rk-project-card__media"><img src="../assets/images/projects/process-plant.webp" alt="خطوط إنتاج ومواسير داخل مصنع" width="1129" height="802" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">مصنع أغذية — جدة</a></h2>
+              <div class="rk-project-card__meta"><span>نظام رغوة</span><span>صيانة سنوية</span><span>2025</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="riyadh" data-systems="sprinkler">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">نموذج</span>
+            <div class="rk-project-card__media"><img src="../assets/images/systems/hose-reel.webp" alt="كابينة بكرة خرطوم في ممر مبنى" width="1366" height="768" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">برج مكاتب — الرياض</a></h2>
+              <div class="rk-project-card__meta"><span>رشاشات</span><span>بكرات خراطيم</span><span>2023</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="jeddah" data-systems="clean-agent">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">نموذج</span>
+            <div class="rk-project-card__media"><img src="../assets/images/systems/clean-agent.webp" alt="أسطوانات غاز إطفاء في غرفة خوادم" width="706" height="270" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">غرفة خوادم — جدة</a></h2>
+              <div class="rk-project-card__meta"><span>نظام غاز Clean Agent</span><span>2024</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="dammam" data-systems="pump">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">نموذج</span>
+            <div class="rk-project-card__media"><img src="../assets/images/products/ul-fm/multi-pump.webp" alt="عدة مضخات حريق في غرفة مضخات" width="474" height="266" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">غرفة مضخات — الدمام</a></h2>
+              <div class="rk-project-card__meta"><span>مضخات Split Case</span><span>2023</span></div></div>
+          </article>
+        </div>
+        <!-- @endforeach -->
+      </div>
+      <div class="rk-empty d-none mt-4"></div>
+    </div>
+  </section>
+</main>
+<!-- @include quote-cta -->
+<!-- @include footer -->
+<!-- @include scripts -->

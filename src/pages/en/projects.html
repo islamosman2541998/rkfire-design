@@ -1,0 +1,87 @@
+<!-- @meta {"title":"Fire Pump & Fire Protection Projects","heading":"Projects","description":"Sample Rokn Agzal projects supplying and installing fire pumps, sprinkler, hydrant, foam and clean agent systems in Riyadh, Dammam and Jeddah.","nav":"projects"} -->
+<!-- @include head -->
+<!-- @include header -->
+<main id="main">
+  <!-- @include page-header -->
+
+  <section class="rk-section" data-rk-filterable>
+    <div class="container">
+      <div class="alert alert-warning rounded-0 mb-4" role="note"><b>Sample data:</b> the projects shown illustrate the design and will be replaced with the company's real projects.</div>
+      <div class="rk-filters" role="group" aria-label="Filter projects">
+        <div class="rk-filter-group">
+          <span class="rk-filter-group__label">City:</span>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="all" aria-pressed="true">All</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="riyadh" aria-pressed="false">Riyadh</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="dammam" aria-pressed="false">Dammam</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="city" data-filter-value="jeddah" aria-pressed="false">Jeddah</button>
+        </div>
+        <div class="rk-filter-group">
+          <span class="rk-filter-group__label">System:</span>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="all" aria-pressed="true">All</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="pump" aria-pressed="false">Fire pumps</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="sprinkler" aria-pressed="false">Sprinklers</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="hydrant" aria-pressed="false">Hydrants</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="foam" aria-pressed="false">Foam</button>
+          <button class="rk-filter-btn" type="button" data-filter-key="systems" data-filter-value="clean-agent" aria-pressed="false">Clean agent</button>
+        </div>
+      </div>
+      <p class="visually-hidden" aria-live="polite" data-rk-filter-status></p>
+      <div class="row g-4">
+        <!-- @foreach projects -->
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="dammam" data-systems="pump sprinkler">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">Sample</span>
+            <div class="rk-project-card__media"><img src="../assets/images/services/hvac.webp" alt="Pipe network and valves in a warehouse" width="1127" height="796" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">Logistics warehouse — Dammam</a></h2>
+              <div class="rk-project-card__meta"><span>UL/FM pump 1000 GPM</span><span>Sprinkler network</span><span>2025</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="riyadh" data-systems="pump hydrant">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">Sample</span>
+            <div class="rk-project-card__media"><img src="../assets/images/services/electrical.webp" alt="Electrical panel room" width="1125" height="794" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">Commercial complex — Riyadh</a></h2>
+              <div class="rk-project-card__meta"><span>RKFIRE E.D.J</span><span>Hydrant network</span><span>2024</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="jeddah" data-systems="foam pump">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">Sample</span>
+            <div class="rk-project-card__media"><img src="../assets/images/projects/process-plant.webp" alt="Process lines and piping inside a factory" width="1129" height="802" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">Food factory — Jeddah</a></h2>
+              <div class="rk-project-card__meta"><span>Foam system</span><span>Annual maintenance</span><span>2025</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="riyadh" data-systems="sprinkler">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">Sample</span>
+            <div class="rk-project-card__media"><img src="../assets/images/systems/hose-reel.webp" alt="Hose reel cabinet in a building corridor" width="1366" height="768" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">Office tower — Riyadh</a></h2>
+              <div class="rk-project-card__meta"><span>Sprinklers</span><span>Hose reels</span><span>2023</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="jeddah" data-systems="clean-agent">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">Sample</span>
+            <div class="rk-project-card__media"><img src="../assets/images/systems/clean-agent.webp" alt="Clean agent cylinders in a server room" width="706" height="270" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">Server room — Jeddah</a></h2>
+              <div class="rk-project-card__meta"><span>Clean agent system</span><span>2024</span></div></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-rk-item data-city="dammam" data-systems="pump">
+          <article class="rk-project-card">
+            <span class="rk-sample-tag">Sample</span>
+            <div class="rk-project-card__media"><img src="../assets/images/products/ul-fm/multi-pump.webp" alt="Several fire pumps in a pump room" width="474" height="266" loading="lazy"></div>
+            <div class="rk-project-card__body"><h2 class="h3"><a href="project-details.html">Pump room — Dammam</a></h2>
+              <div class="rk-project-card__meta"><span>Split case pumps</span><span>2023</span></div></div>
+          </article>
+        </div>
+        <!-- @endforeach -->
+      </div>
+      <div class="rk-empty d-none mt-4"></div>
+    </div>
+  </section>
+</main>
+<!-- @include quote-cta -->
+<!-- @include footer -->
+<!-- @include scripts -->

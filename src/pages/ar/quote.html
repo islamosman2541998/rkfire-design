@@ -1,0 +1,154 @@
+<!-- @meta {"title":"اطلب عرض سعر لمضخة حريق أو نظام إطفاء","heading":"طلب عرض سعر","description":"اطلب عرض سعر فني من ركن أجزال لمضخة حريق أو نظام إطفاء أو عقد صيانة، بثلاث خطوات: نوع الطلب، والمواصفات، وبيانات التواصل.","nav":""} -->
+<!-- @include head -->
+<!-- @include header -->
+<main id="main">
+  <!-- @include page-header -->
+
+  <section class="rk-section">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-8">
+          <form class="rk-form rk-form-box rk-wizard" id="rk-quote" action="#" method="post">
+            <ol class="rk-wizard__steps">
+              <li aria-current="step"><span class="rk-wizard__no">1</span>الطلب</li>
+              <li><span class="rk-wizard__no">2</span>المواصفات</li>
+              <li><span class="rk-wizard__no">3</span>بيانات التواصل</li>
+            </ol>
+
+            <fieldset data-step="1">
+              <legend>ماذا تحتاج؟</legend>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="q-type">نوع الطلب <span class="req">*</span></label>
+                  <select class="form-select" id="q-type" name="type" data-rules="required" aria-describedby="q-type-error">
+                    <option value="">اختر</option>
+                    <option value="pump">مضخة حريق</option>
+                    <option value="system">نظام إطفاء</option>
+                    <option value="maintenance">صيانة / عقد صيانة</option>
+                  </select>
+                  <div class="rk-field-error" id="q-type-error" aria-live="polite"></div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-product">المنتج أو النظام <span class="req">*</span></label>
+                  <select class="form-select" id="q-product" name="product" data-rules="required" aria-describedby="q-product-error">
+                    <option value="">اختر</option>
+                    <optgroup label="مجموعات RKFIRE">
+                      <option value="rkfire-edj">RKFIRE E.D.J — كهرباء + ديزل + جوكي</option>
+                      <option value="rkfire-dj">RKFIRE D.J — ديزل + جوكي</option>
+                      <option value="rkfire-ej">RKFIRE E.J — كهرباء + جوكي</option>
+                    </optgroup>
+                    <optgroup label="EBITT UL Listed">
+                      <option value="ebitt-end-suction">EBITT End Suction</option>
+                      <option value="ebitt-split-case">EBITT Split Case</option>
+                    </optgroup>
+                    <optgroup label="UL / FM Approved">
+                      <option value="ulfm-end-suction">End Suction</option>
+                      <option value="ulfm-split-case">Split Case</option>
+                      <option value="ulfm-vertical-turbine">Vertical Turbine</option>
+                    </optgroup>
+                    <optgroup label="أنظمة الإطفاء">
+                      <option value="sprinkler">الرشاشات الأوتوماتيكية</option>
+                      <option value="hose-reel">بكرات الخراطيم</option>
+                      <option value="hydrant">حنفيات الحريق</option>
+                      <option value="foam">أنظمة الرغوة</option>
+                      <option value="clean-agent">أنظمة الغاز</option>
+                    </optgroup>
+                    <option value="other">أخرى / غير متأكد</option>
+                  </select>
+                  <div class="rk-field-error" id="q-product-error" aria-live="polite"></div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="2" hidden>
+              <legend>المواصفات المطلوبة</legend>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label class="form-label" for="q-gpm">التدفق (GPM)</label>
+                  <input class="form-control" id="q-gpm" name="gpm" inputmode="numeric" placeholder="مثال: 750">
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="q-psi">الضغط (PSI)</label>
+                  <input class="form-control" id="q-psi" name="psi" inputmode="numeric" placeholder="مثال: 120">
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="q-drive">نوع التشغيل</label>
+                  <select class="form-select" id="q-drive" name="drive">
+                    <option value="">غير محدد</option>
+                    <option value="electric">كهرباء</option>
+                    <option value="diesel">ديزل</option>
+                    <option value="electric-diesel">كهرباء + ديزل احتياطي</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-facility">نوع المنشأة</label>
+                  <select class="form-select" id="q-facility" name="facility">
+                    <option value="">اختر</option>
+                    <option>مستودع</option><option>مصنع</option><option>مبنى تجاري</option><option>مبنى سكني</option><option>مستشفى / مدرسة</option><option>أخرى</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-city">المدينة <span class="req">*</span></label>
+                  <select class="form-select" id="q-city" name="city" data-rules="required" aria-describedby="q-city-error">
+                    <option value="">اختر</option>
+                    <option>الرياض</option><option>الدمام</option><option>جدة</option><option>مدينة أخرى</option>
+                  </select>
+                  <div class="rk-field-error" id="q-city-error" aria-live="polite"></div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="3" hidden>
+              <legend>بيانات التواصل</legend>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="q-name">الاسم <span class="req">*</span></label>
+                  <input class="form-control" id="q-name" name="name" autocomplete="name" data-rules="required" aria-describedby="q-name-error">
+                  <div class="rk-field-error" id="q-name-error" aria-live="polite"></div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-company">الشركة</label>
+                  <input class="form-control" id="q-company" name="company" autocomplete="organization">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-phone">رقم الجوال <span class="req">*</span></label>
+                  <input class="form-control" id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XXXXXXXX" data-rules="required phone" aria-describedby="q-phone-error">
+                  <div class="rk-field-error" id="q-phone-error" aria-live="polite"></div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="q-email">البريد الإلكتروني</label>
+                  <input class="form-control" id="q-email" name="email" type="email" autocomplete="email" data-rules="email" aria-describedby="q-email-error">
+                  <div class="rk-field-error" id="q-email-error" aria-live="polite"></div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="q-notes">ملاحظات</label>
+                  <textarea class="form-control" id="q-notes" name="notes" rows="4" placeholder="مثال: مساحة المستودع، ارتفاع التخزين، وجود خزان مياه…"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="rk-wizard__nav">
+              <button class="btn-rk-outline" type="button" data-rk-back><i class="bi bi-arrow-right" aria-hidden="true"></i> السابق</button>
+              <button class="btn-rk" type="button" data-rk-next>التالي <i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+              <button class="btn-rk d-none" type="submit">إرسال الطلب</button>
+            </div>
+          </form>
+          <div class="rk-form-success" role="status" hidden></div>
+        </div>
+        <div class="col-lg-4">
+          <div class="rk-branch">
+            <h2 class="h3">تفضّل التواصل مباشرة؟</h2>
+            <ul>
+              <li><i class="bi bi-whatsapp" aria-hidden="true"></i><a href="https://wa.me/966506529642" class="ltr">+966 50 652 9642</a></li>
+              <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+966536001427" class="ltr">+966 53 600 1427</a></li>
+              <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:sales@rkfire.net">sales@rkfire.net</a></li>
+            </ul>
+            <p class="small mt-3 mb-0">نرد على الطلبات في نفس يوم العمل، من الأحد إلى الخميس.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @include footer -->
+<!-- @include scripts -->
