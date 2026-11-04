@@ -73,6 +73,11 @@ test('pageVars computes direction and alternate url', () => {
   assert.equal(en.extraCss, '<link>');
 });
 
+test('pageVars gives an absolute site url without a trailing slash (link previews need absolute URLs)', () => {
+  const { siteUrl } = pageVars('ar', 'about.html', {});
+  assert.match(siteUrl, /^https?:\/\/[^/]+(\/.*[^/])?$/);
+});
+
 test('buildAll fails when a page exists in only one language', () => {
   const root = tmpProject();
   fs.writeFileSync(path.join(root, 'src', 'pages', 'ar', 'only-ar.html'), '<!-- @meta {"title":"x","description":"y","nav":""} -->\n<h1>x</h1>');

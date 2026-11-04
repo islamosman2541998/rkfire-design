@@ -9,7 +9,7 @@ Bilingual (Arabic RTL default, English LTR) prototype of the Rokn Agzal — RKFI
 
 ## Working on it
 
-Edit files in `src/` only. `ar/` and `en/` are generated.
+Edit files in `src/` only. `ar/`, `en/` and the root `index.html` are generated.
 
 ```bash
 npm run build    # src/ → ar/ + en/
@@ -45,6 +45,12 @@ The repository is the website: clone it into the domain's web root (e.g. `public
 - `.htaccess` (Apache / LiteSpeed) returns 404 for `.git/`, `src/`, `tests/`, `tools/`, `docs/`, the Markdown files, `build.js`, `package.json` and `styleguide.html`, turns off directory listings, serves `/ar/404.html` for missing pages, and sets compression and cache headers.
 - On nginx or another server without `.htaccess`, block the same paths in the server config, or upload only `index.html`, `ar/`, `en/` and `assets/`.
 - To update the live site: `git pull` in the web root.
+
+### Domain and link previews
+
+WhatsApp, Facebook and other link previews only read absolute URLs, so canonical, hreflang and Open Graph tags use the site address set in `build.js` (`SITE_URL`, currently `https://rk-fire.mius.it.com`). When the site moves to the client's domain, change that line (or run `SITE_URL=https://example.com npm run build`), rebuild and push. The root `index.html` is generated from `src/index.html` for the same reason.
+
+The preview image is `assets/images/brand/og-image.jpg` (1200×630, official logo centred so it survives a square crop). WhatsApp caches previews per URL: after changing it, test with a fresh URL such as `…/ar/index.html?v=2`.
 
 ## Notes for the Laravel phase
 

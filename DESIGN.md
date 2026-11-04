@@ -16,6 +16,7 @@ The logo is the official approved mark and is **used as is** — never redrawn, 
 | `assets/images/brand/logo.png` | Transparent lockup for white backgrounds (header) |
 | `assets/images/brand/logo-dark.png` | Lockup on its black ground (footer, dark surfaces) |
 | `assets/images/brand/favicon.png`, `apple-touch-icon.png` | RK mark on black, for browser and home-screen icons |
+| `assets/images/brand/og-image.jpg` | 1200×630 link-preview image (WhatsApp, Facebook, X): black lockup centred, brand stripes in two corners |
 
 ## Colour
 
@@ -102,7 +103,7 @@ All motion uses one easing, `--rk-ease` (`cubic-bezier(.22, 1, .36, 1)`), short 
 | `.rk-page-header` | Charcoal title band + breadcrumb + brand stripes on inner pages |
 | `.rk-hero` (`__text`, `__media`, `__frame`, `__actions`), `.rk-badges`, `.rk-badge-cert` | Home hero and certification badges |
 | `.rk-reveal` (`--zoom`, `--side`, `.is-in`) | Scroll-reveal states, set by JavaScript only |
-| `.rk-brands` | Grayscale brand logo strip (Swiper) |
+| `.rk-brands` | Brand logo strip in full colour (Swiper) |
 | `.rk-cat-grid`, `.rk-product-card` (`__media`, `__body`, `__specs`, `--wide`), `.rk-spec-chip` | Product listing |
 | `.rk-systems` (`__tabs`, `__tab`, `__panel`), `.rk-std` | Home systems tabs, NFPA standard tag |
 | `.rk-steps` | 4-step process timeline |

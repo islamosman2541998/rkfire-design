@@ -331,10 +331,6 @@
     64,
     64
   ],
-  "home/og.jpg": [
-    1200,
-    630
-  ],
   "brand/logo-dark.png": [
     410,
     160
@@ -342,5 +338,9 @@
   "brand/apple-touch-icon.png": [
     180,
     180
+  ],
+  "brand/og-image.jpg": [
+    1200,
+    630
   ]
 }

@@ -7,6 +7,9 @@ const path = require('node:path');
 const LANGS = ['ar', 'en'];
 const MAX_INCLUDE_DEPTH = 5;
 const REQUIRED_META = ['title', 'description', 'nav'];
+// Public address of the site. Canonical, hreflang and Open Graph URLs must be absolute
+// (WhatsApp and other link previews ignore relative ones). Change it when the domain changes, then rebuild.
+const SITE_URL = (process.env.SITE_URL || 'https://rk-fire.mius.it.com').replace(/\/+$/, '');
 
 function parseMeta(html, file) {
   const match = html.match(/^\s*<!--\s*@meta\s+([\s\S]*?)\s*-->\r?\n?/);
@@ -62,6 +65,7 @@ function pageVars(lang, page, meta) {
     lang,
     dir: lang === 'ar' ? 'rtl' : 'ltr',
     page,
+    siteUrl: SITE_URL,
     altLang,
     altLangUrl: `../${altLang}/${page}`,
     bootstrapCss: `../assets/vendor/bootstrap/bootstrap${lang === 'ar' ? '.rtl' : ''}.min.css`,
@@ -98,7 +102,12 @@ function buildAll({ root }) {
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, html);
   }
-  // Drop output pages whose source was removed or renamed, so they never reach the check or the ZIP.
+  // Root index.html (redirect to /ar/ with its own link-preview tags) only needs the site address.
+  const rootSrc = path.join(srcDir, 'index.html');
+  if (fs.existsSync(rootSrc)) {
+    fs.writeFileSync(path.join(root, 'index.html'), renderVars(fs.readFileSync(rootSrc, 'utf8'), { siteUrl: SITE_URL }));
+  }
+  // Drop output pages whose source was removed or renamed, so they never reach the check.
   for (const lang of LANGS) {
     const outDir = path.join(root, lang);
     for (const file of fs.readdirSync(outDir).filter((f) => f.endsWith('.html'))) {

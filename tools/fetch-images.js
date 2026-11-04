@@ -49,10 +49,7 @@ async function main() {
       console.error(`✖ ${entry.out}: ${err.message}`);
     }
   }
-  // Open Graph image (1200×630, cropped from the workshop hero photo).
-  // assets/images/brand/ (logo, favicon) holds the official brand files and is maintained by hand, not imported.
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', path.join(RAW, 'fb__24.jpg'), '-vf', 'scale=1200:-2,crop=1200:630', '-q:v', '3', path.join(OUT, 'home', 'og.jpg')]);
-  sizes['home/og.jpg'] = size(path.join(OUT, 'home', 'og.jpg'));
+  // assets/images/brand/ (logo, favicon, og-image.jpg) holds the official brand files and is maintained by hand, not imported.
   fs.writeFileSync(path.join(__dirname, 'images-sizes.json'), JSON.stringify(sizes, null, 2) + '\n');
   console.log(`${Object.keys(sizes).length} images, ${failed} failed`);
   process.exitCode = failed ? 1 : 0;
