@@ -252,9 +252,15 @@ img { max-width: 100%; height: auto; }
 
 /* ---------- Brands strip ---------- */
 .rk-brands { background: #fff; border-block: 1px solid var(--rk-line); padding-block: 1.5rem; }
-.rk-brands .swiper-slide { display: flex; align-items: center; justify-content: center; height: 64px; }
-.rk-brands img { max-height: 48px; width: auto; mix-blend-mode: multiply; transition: transform .3s var(--rk-ease); }
-.rk-brands img:hover { transform: scale(1.06); }
+/* Brand and approval logos (EBITT, MENA, SASO, UL, FM, NFPA, ISO): a centred row, no slider. */
+.rk-brand-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.5rem 4rem; }
+.rk-brand-row > div { display: flex; align-items: center; justify-content: center; }
+.rk-brand-row img { height: 52px; width: auto; max-width: 100%; transition: transform .3s var(--rk-ease); }
+.rk-brand-row img:hover { transform: scale(1.04); }
+.rk-brand-row--lg { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-block-start: 1.5rem; }
+.rk-brand-row--lg > div { height: 128px; padding: 1rem 1.25rem; border: 1px solid var(--rk-line); border-radius: var(--rk-radius); background: #fff; }
+.rk-brand-row--lg img { height: auto; max-height: 88px; max-width: 100%; }
+@media (max-width: 575.98px) { .rk-brand-row { gap: 1.25rem 2.5rem; } .rk-brand-row img { height: 40px; } .rk-brand-row--lg img { height: auto; max-height: 72px; } .rk-brand-row--lg > div { height: 108px; } }
 
 /* ---------- Product card ---------- */
 .rk-product-card { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--rk-line); border-radius: var(--rk-radius); overflow: hidden; background: #fff; transition: border-color .15s; }

@@ -170,19 +170,6 @@ jQuery(function ($) {
     show(0);
   }
 
-  function initBrandsSlider() {
-    var el = document.querySelector('.rk-brands .swiper');
-    if (!el || !window.Swiper) return;
-    // eslint-disable-next-line no-new
-    new window.Swiper(el, {
-      slidesPerView: 2.5,
-      spaceBetween: 24,
-      loop: true,
-      autoplay: { delay: 2500, pauseOnMouseEnter: true, disableOnInteraction: false },
-      breakpoints: { 576: { slidesPerView: 3.5 }, 992: { slidesPerView: 6 } }
-    });
-  }
-
   // Mobile menu: open the group that holds the current page, and mark the current sub-page link.
   function initMobileMenu() {
     var page = window.location.pathname.split('/').pop() || 'index.html';
@@ -255,7 +242,6 @@ jQuery(function ($) {
   initFilters();
   initSimpleForms();
   initQuoteWizard();
-  initBrandsSlider();
   initGalleries();
   initMobileMenu();
   initReveal();

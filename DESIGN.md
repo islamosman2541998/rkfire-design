@@ -13,10 +13,10 @@ The logo is the official approved mark and is **used as is** — never redrawn, 
 
 | File | Use |
 |---|---|
-| `assets/images/brand/logo.png` | Transparent lockup for white backgrounds (header) |
-| `assets/images/brand/logo-dark.png` | Lockup on its black ground (footer, dark surfaces) |
-| `assets/images/brand/favicon.png`, `apple-touch-icon.png` | RK mark on black, for browser and home-screen icons |
-| `assets/images/brand/og-image.jpg` | 1200×630 link-preview image (WhatsApp, Facebook, X): black lockup centred, brand stripes in two corners |
+| `assets/images/brand/logo.png` | Transparent lockup (red RK mark + black RKFIRE wordmark) for white backgrounds (header) |
+| `assets/images/brand/logo-dark.png` | Transparent lockup with white wordmark, for the black footer and dark surfaces |
+| `assets/images/brand/favicon.png`, `apple-touch-icon.png` | Red RK mark, for browser and home-screen icons |
+| `assets/images/brand/og-image.jpg` | 1200×630 link-preview image (WhatsApp, Facebook, X): lockup centred on white |
 
 ## Colour
 
@@ -103,7 +103,7 @@ All motion uses one easing, `--rk-ease` (`cubic-bezier(.22, 1, .36, 1)`), short 
 | `.rk-page-header` | Charcoal title band + breadcrumb + brand stripes on inner pages |
 | `.rk-hero` (`__text`, `__media`, `__frame`, `__actions`), `.rk-badges`, `.rk-badge-cert` | Home hero and certification badges |
 | `.rk-reveal` (`--zoom`, `--side`, `.is-in`) | Scroll-reveal states, set by JavaScript only |
-| `.rk-brands` | Brand logo strip in full colour (Swiper) |
+| `.rk-brands`, `.rk-brand-row` | Brand and approval logos (EBITT, MENA, SASO, UL, FM, NFPA, ISO) as a centred logo row in full colour |
 | `.rk-cat-grid`, `.rk-product-card` (`__media`, `__body`, `__specs`, `--wide`), `.rk-spec-chip` | Product listing |
 | `.rk-systems` (`__tabs`, `__tab`, `__panel`), `.rk-std` | Home systems tabs, NFPA standard tag |
 | `.rk-steps` | 4-step process timeline |
@@ -122,7 +122,7 @@ All motion uses one easing, `--rk-ease` (`cubic-bezier(.22, 1, .36, 1)`), short 
 ## Forbidden (keeps the site from looking templated / AI-made)
 
 - Soft gradients, glassmorphism, emoji. (The brand stripes are flat colour bands, not gradients.)
-- Altering the logo: recolouring, redrawing, separating the tagline, or placing the black-ground version on a light page.
+- Altering the logo: recolouring, redrawing, or placing the white-wordmark version on a light page.
 - Orange as text colour on white.
 - Invented statistics ("+500 projects"). Numbers come from real data only (GPM, PSI, branch count).
 - Rows of three identical icon + title + text cards.

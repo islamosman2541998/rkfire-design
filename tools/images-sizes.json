@@ -188,100 +188,8 @@
     226
   ],
   "brands/ebitt.webp": [
-    758,
-    404
-  ],
-  "brands/armstrong.webp": [
-    154,
-    44
-  ],
-  "brands/patterson.webp": [
-    114,
-    64
-  ],
-  "brands/peerless.webp": [
-    127,
-    58
-  ],
-  "brands/pentair.webp": [
-    116,
-    62
-  ],
-  "brands/lowara.webp": [
-    132,
-    42
-  ],
-  "brands/speroni.webp": [
-    146,
-    38
-  ],
-  "brands/purity.webp": [
-    163,
-    42
-  ],
-  "brands/grundfos.webp": [
-    135,
-    44
-  ],
-  "brands/ksb.webp": [
-    112,
-    42
-  ],
-  "brands/united-agf.webp": [
-    83,
-    108
-  ],
-  "brands/giacomini.webp": [
-    167,
-    36
-  ],
-  "brands/nibco.webp": [
-    90,
-    34
-  ],
-  "brands/ashcroft.webp": [
-    128,
-    30
-  ],
-  "brands/lede.webp": [
-    89,
-    52
-  ],
-  "brands/mueller-steam.webp": [
-    142,
-    28
-  ],
-  "brands/kennedy.webp": [
-    156,
-    34
-  ],
-  "brands/potter.webp": [
-    116,
-    30
-  ],
-  "brands/mueller.webp": [
-    91,
-    30
-  ],
-  "brands/val-matic.webp": [
-    109,
-    36
-  ],
-  "brands/globe-hanger.webp": [
-    108,
-    42
-  ],
-  "brands/ocv.webp": [
-    61,
-    64
-  ],
-  "brands/globe.webp": [
-    119,
-    56
-  ],
-  "brands/cla-val.webp": [
-    77,
-    74
+    675,
+    271
   ],
   "certificates/ul-listed.webp": [
     163,
@@ -342,5 +250,29 @@
   "brand/og-image.jpg": [
     1200,
     630
+  ],
+  "brands/mena.webp": [
+    402,
+    113
+  ],
+  "brands/saso.webp": [
+    80,
+    123
+  ],
+  "brands/ul.webp": [
+    80,
+    99
+  ],
+  "brands/fm.webp": [
+    137,
+    92
+  ],
+  "brands/nfpa.webp": [
+    87,
+    93
+  ],
+  "brands/iso-9001.webp": [
+    117,
+    113
   ]
 }

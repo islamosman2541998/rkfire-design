@@ -24,7 +24,7 @@ Source: spec §9 (`docs/superpowers/specs/2026-11-03-rkfire-frontend-redesign-de
 
 | Marker in `src/` | Entity / query | Pages |
 |---|---|---|
-| `@foreach brands` | `Brand` ordered by sort | `index` (Swiper strip), `about` (grid, via `partials/*/brands-grid.html`) |
+| `@foreach brands` | `Brand` ordered by sort | `index` (logo row), `about` (logo row, via `partials/*/brands-grid.html`) |
 | `@foreach productCategories` | `ProductCategory` | `index` |
 | `@foreach products (category: …)` | `Product` where category = rkfire-package / ebitt-ul / ul-fm | `products-rkfire-package`, `products-ebitt-ul`, `products-ul-fm` |
 | `@foreach product.images` | `Product.images` | `product-details` |
