@@ -102,7 +102,7 @@ function buildAll({ root }) {
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, html);
   }
-  // Root index.html (redirect to /ar/ with its own link-preview tags) only needs the site address.
+  // Root index.html (redirect to /en/ with its own link-preview tags) only needs the site address.
   const rootSrc = path.join(srcDir, 'index.html');
   if (fs.existsSync(rootSrc)) {
     fs.writeFileSync(path.join(root, 'index.html'), renderVars(fs.readFileSync(rootSrc, 'utf8'), { siteUrl: SITE_URL }));

@@ -1,7 +1,7 @@
 # RKFIRE — Design System
 
 Follows the client's **RKFIRE Brand Identity** (الهوية البصرية): white and off-white surfaces, charcoal for structure, Primary Red for action, and angled red–orange–yellow stripes with light contour lines as the graphic language.
-Bilingual: Arabic (RTL, default) and English (LTR) share one stylesheet.
+Bilingual: English (LTR, default) and Arabic (RTL) share one stylesheet.
 
 - **Source of truth:** `assets/css/style.css` → `:root` tokens
 - **Live preview:** `styleguide.html` (has an RTL/LTR toggle)

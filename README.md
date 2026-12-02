@@ -1,6 +1,6 @@
 # RKFIRE — static front-end prototype
 
-Bilingual (Arabic RTL default, English LTR) prototype of the Rokn Agzal — RKFIRE website, built to show the client and then port to Laravel MVC.
+Bilingual (English LTR default, Arabic RTL) prototype of the Rokn Agzal — RKFIRE website, built to show the client and then port to Laravel MVC.
 
 - Spec: `docs/superpowers/specs/2026-11-03-rkfire-frontend-redesign-design.md`
 - Plan: `docs/superpowers/plans/2026-11-03-rkfire-frontend-redesign.md`
@@ -35,14 +35,14 @@ assets/vendor/          Bootstrap 5.3.3, jQuery 3.7.1, Swiper 11.1.14, GLightbox
 
 ## Preview
 
-- Laragon: `http://rkfire-design.test/ar/` (or `http://localhost/rkfire-design/ar/`)
-- Without a server: open `ar/index.html` directly. All paths are relative. Browsers block web fonts over `file://`, so the brand fonts only show when served over HTTP.
+- Laragon: `http://rkfire-design.test/en/` (or `http://localhost/rkfire-design/en/`)
+- Without a server: open `en/index.html` directly. All paths are relative. Browsers block web fonts over `file://`, so the brand fonts only show when served over HTTP.
 
 ## Deploy
 
-The repository is the website: clone it into the domain's web root (e.g. `public_html`). `/` redirects to `/ar/`.
+The repository is the website: clone it into the domain's web root (e.g. `public_html`). `/` redirects to `/en/`.
 
-- `.htaccess` (Apache / LiteSpeed) returns 404 for `.git/`, `src/`, `tests/`, `tools/`, `docs/`, the Markdown files, `build.js`, `package.json` and `styleguide.html`, turns off directory listings, serves `/ar/404.html` for missing pages, and sets compression and cache headers.
+- `.htaccess` (Apache / LiteSpeed) returns 404 for `.git/`, `src/`, `tests/`, `tools/`, `docs/`, the Markdown files, `build.js`, `package.json` and `styleguide.html`, turns off directory listings, serves `/en/404.html` for missing pages, and sets compression and cache headers.
 - On nginx or another server without `.htaccess`, block the same paths in the server config, or upload only `index.html`, `ar/`, `en/` and `assets/`.
 - To update the live site: `git pull` in the web root.
 
